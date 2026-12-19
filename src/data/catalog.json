@@ -1,0 +1,38 @@
+{
+  "products": [
+    "Wireless Mouse",
+    "Cotton Shirt",
+    "Lunch Box",
+    "Notebook",
+    "Headphones",
+    "Denim Jeans",
+    "Coffee Mug",
+    "Sketchbook",
+    "Keyboard",
+    "Linen Dress",
+    "Desk Lamp",
+    "Pen Set",
+    "USB Hub",
+    "Polo Shirt",
+    "Water Bottle",
+    "Planner",
+    "Speaker",
+    "Scarf",
+    "Frying Pan",
+    "Pencil Set"
+  ],
+  "categories": ["Electronics", "Clothing", "Home", "Stationery"],
+  "stores": ["Chennai", "Vellore", "Madurai", "Bengaluru", "Kochi"],
+  "names": [
+    "Ananya",
+    "Vijay",
+    "Meera",
+    "Karthik",
+    "Priya",
+    "Arjun",
+    "Kavya",
+    "Dev",
+    "Asha",
+    "Nila"
+  ]
+}

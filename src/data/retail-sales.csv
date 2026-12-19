@@ -1,0 +1,503 @@
+line,order,product,category,customer,store,city,date,qty,price,discount
+1,1000,Wireless Mouse,Electronics,Ananya Rao,Chennai Central,Chennai,01/01/2025,1,120,20
+2,1000,Polo Shirt,Clothing,Ananya Rao,Chennai Central,Chennai,01/01/2025,2,1225,0
+3,1001,Coffee Mug,Home,Dev Rao,Bengaluru Central,Bengaluru,02/01/2025,3,630,0
+4,1001,Pencil Set,Stationery,Dev Rao,Bengaluru Central,Bengaluru,02/01/2025,4,1735,20
+5,1002,USB Hub,Electronics,Priya Kumar,Vellore Central,Vellore,03/01/2025,1,1140,0
+6,1002,Denim Jeans,Clothing,Priya Kumar,Vellore Central,Vellore,03/01/2025,2,545,0
+7,1003,Frying Pan,Home,Vijay Iyer,Kochi Central,Kochi,05/01/2025,3,1650,20
+8,1003,Pen Set,Stationery,Vijay Iyer,Kochi Central,Kochi,05/01/2025,4,1055,0
+9,1004,Headphones,Electronics,Asha Iyer,Madurai Central,Madurai,06/01/2025,1,460,0
+10,1004,Scarf,Clothing,Asha Iyer,Madurai Central,Madurai,06/01/2025,2,1565,20
+11,1005,Desk Lamp,Home,Arjun Rao,Chennai Central,Chennai,08/01/2025,3,970,0
+12,1005,Notebook,Stationery,Arjun Rao,Chennai Central,Chennai,08/01/2025,4,375,0
+13,1006,Speaker,Electronics,Meera Kumar,Bengaluru Central,Bengaluru,09/01/2025,1,1480,20
+14,1006,Linen Dress,Clothing,Meera Kumar,Bengaluru Central,Bengaluru,09/01/2025,2,885,0
+15,1007,Lunch Box,Home,Nila Kumar,Vellore Central,Vellore,11/01/2025,3,290,0
+16,1007,Planner,Stationery,Nila Kumar,Vellore Central,Vellore,11/01/2025,4,1395,20
+17,1008,Keyboard,Electronics,Kavya Iyer,Kochi Central,Kochi,12/01/2025,1,800,0
+18,1008,Cotton Shirt,Clothing,Kavya Iyer,Kochi Central,Kochi,12/01/2025,2,205,0
+19,1009,Water Bottle,Home,Karthik Rao,Madurai Central,Madurai,14/01/2025,3,1310,20
+20,1009,Sketchbook,Stationery,Karthik Rao,Madurai Central,Madurai,14/01/2025,4,715,0
+21,1010,Cotton Shirt,Clothing,Ananya Kumar,Chennai Central,Chennai,15/01/2025,1,205,0
+22,1010,Water Bottle,Home,Ananya Kumar,Chennai Central,Chennai,15/01/2025,2,1310,20
+23,1011,Sketchbook,Stationery,Dev Kumar,Bengaluru Central,Bengaluru,17/01/2025,3,715,0
+24,1011,Wireless Mouse,Electronics,Dev Kumar,Bengaluru Central,Bengaluru,17/01/2025,4,120,0
+25,1012,Polo Shirt,Clothing,Priya Iyer,Vellore Central,Vellore,18/01/2025,1,1225,20
+26,1012,Coffee Mug,Home,Priya Iyer,Vellore Central,Vellore,18/01/2025,2,630,0
+27,1013,Pencil Set,Stationery,Vijay Rao,Kochi Central,Kochi,20/01/2025,3,1735,0
+28,1013,USB Hub,Electronics,Vijay Rao,Kochi Central,Kochi,20/01/2025,4,1140,20
+29,1014,Denim Jeans,Clothing,Asha Rao,Madurai Central,Madurai,21/01/2025,1,545,0
+30,1014,Frying Pan,Home,Asha Rao,Madurai Central,Madurai,21/01/2025,2,1650,0
+31,1015,Pen Set,Stationery,Arjun Kumar,Chennai Central,Chennai,22/01/2025,3,1055,20
+32,1015,Headphones,Electronics,Arjun Kumar,Chennai Central,Chennai,22/01/2025,4,460,0
+33,1016,Scarf,Clothing,Meera Iyer,Bengaluru Central,Bengaluru,24/01/2025,1,1565,0
+34,1016,Desk Lamp,Home,Meera Iyer,Bengaluru Central,Bengaluru,24/01/2025,2,970,20
+35,1017,Notebook,Stationery,Nila Iyer,Vellore Central,Vellore,25/01/2025,3,375,0
+36,1017,Speaker,Electronics,Nila Iyer,Vellore Central,Vellore,25/01/2025,4,1480,0
+37,1018,Linen Dress,Clothing,Kavya Rao,Kochi Central,Kochi,27/01/2025,1,885,20
+38,1018,Lunch Box,Home,Kavya Rao,Kochi Central,Kochi,27/01/2025,2,290,0
+39,1019,Planner,Stationery,Karthik Kumar,Madurai Central,Madurai,28/01/2025,3,1395,0
+40,1019,Keyboard,Electronics,Karthik Kumar,Madurai Central,Madurai,28/01/2025,4,800,20
+41,1020,Lunch Box,Home,Ananya Iyer,Chennai Central,Chennai,30/01/2025,1,290,0
+42,1020,Planner,Stationery,Ananya Iyer,Chennai Central,Chennai,30/01/2025,2,1395,0
+43,1021,Keyboard,Electronics,Dev Iyer,Bengaluru Central,Bengaluru,31/01/2025,3,800,20
+44,1021,Cotton Shirt,Clothing,Dev Iyer,Bengaluru Central,Bengaluru,31/01/2025,4,205,0
+45,1022,Water Bottle,Home,Priya Rao,Vellore Central,Vellore,02/02/2025,1,1310,0
+46,1022,Sketchbook,Stationery,Priya Rao,Vellore Central,Vellore,02/02/2025,2,715,20
+47,1023,Wireless Mouse,Electronics,Vijay Kumar,Kochi Central,Kochi,03/02/2025,3,120,0
+48,1023,Polo Shirt,Clothing,Vijay Kumar,Kochi Central,Kochi,03/02/2025,4,1225,0
+49,1024,Coffee Mug,Home,Asha Kumar,Madurai Central,Madurai,05/02/2025,1,630,20
+50,1024,Pencil Set,Stationery,Asha Kumar,Madurai Central,Madurai,05/02/2025,2,1735,0
+51,1025,USB Hub,Electronics,Arjun Iyer,Chennai Central,Chennai,06/02/2025,3,1140,0
+52,1025,Denim Jeans,Clothing,Arjun Iyer,Chennai Central,Chennai,06/02/2025,4,545,20
+53,1026,Frying Pan,Home,Meera Rao,Bengaluru Central,Bengaluru,08/02/2025,1,1650,0
+54,1026,Pen Set,Stationery,Meera Rao,Bengaluru Central,Bengaluru,08/02/2025,2,1055,0
+55,1027,Headphones,Electronics,Nila Rao,Vellore Central,Vellore,09/02/2025,3,460,20
+56,1027,Scarf,Clothing,Nila Rao,Vellore Central,Vellore,09/02/2025,4,1565,0
+57,1028,Desk Lamp,Home,Kavya Kumar,Kochi Central,Kochi,10/02/2025,1,970,0
+58,1028,Notebook,Stationery,Kavya Kumar,Kochi Central,Kochi,10/02/2025,2,375,20
+59,1029,Speaker,Electronics,Karthik Iyer,Madurai Central,Madurai,12/02/2025,3,1480,0
+60,1029,Linen Dress,Clothing,Karthik Iyer,Madurai Central,Madurai,12/02/2025,4,885,0
+61,1030,Notebook,Stationery,Ananya Rao,Chennai Central,Chennai,13/02/2025,1,375,20
+62,1030,Speaker,Electronics,Ananya Rao,Chennai Central,Chennai,13/02/2025,2,1480,0
+63,1031,Linen Dress,Clothing,Dev Rao,Bengaluru Central,Bengaluru,15/02/2025,3,885,0
+64,1031,Lunch Box,Home,Dev Rao,Bengaluru Central,Bengaluru,15/02/2025,4,290,20
+65,1032,Planner,Stationery,Priya Kumar,Vellore Central,Vellore,16/02/2025,1,1395,0
+66,1032,Keyboard,Electronics,Priya Kumar,Vellore Central,Vellore,16/02/2025,2,800,0
+67,1033,Cotton Shirt,Clothing,Vijay Iyer,Kochi Central,Kochi,18/02/2025,3,205,20
+68,1033,Water Bottle,Home,Vijay Iyer,Kochi Central,Kochi,18/02/2025,4,1310,0
+69,1034,Sketchbook,Stationery,Asha Iyer,Madurai Central,Madurai,19/02/2025,1,715,0
+70,1034,Wireless Mouse,Electronics,Asha Iyer,Madurai Central,Madurai,19/02/2025,2,120,20
+71,1035,Polo Shirt,Clothing,Arjun Rao,Chennai Central,Chennai,21/02/2025,3,1225,0
+72,1035,Coffee Mug,Home,Arjun Rao,Chennai Central,Chennai,21/02/2025,4,630,0
+73,1036,Pencil Set,Stationery,Meera Kumar,Bengaluru Central,Bengaluru,22/02/2025,1,1735,20
+74,1036,USB Hub,Electronics,Meera Kumar,Bengaluru Central,Bengaluru,22/02/2025,2,1140,0
+75,1037,Denim Jeans,Clothing,Nila Kumar,Vellore Central,Vellore,24/02/2025,3,545,0
+76,1037,Frying Pan,Home,Nila Kumar,Vellore Central,Vellore,24/02/2025,4,1650,20
+77,1038,Pen Set,Stationery,Kavya Iyer,Kochi Central,Kochi,25/02/2025,1,1055,0
+78,1038,Headphones,Electronics,Kavya Iyer,Kochi Central,Kochi,25/02/2025,2,460,0
+79,1039,Scarf,Clothing,,Madurai Central,Madurai,27/02/2025,3,1565,20
+80,1039,Desk Lamp,Home,,Madurai Central,Madurai,27/02/2025,4,970,0
+81,1040,Headphones,Electronics,Ananya Kumar,Chennai Central,Chennai,28/02/2025,1,460,0
+82,1040,Scarf,Clothing,Ananya Kumar,Chennai Central,Chennai,28/02/2025,2,1565,20
+83,1041,Desk Lamp,Home,Dev Kumar,Bengaluru Central,Bengaluru,01/03/2025,3,970,0
+84,1041,Notebook,Stationery,Dev Kumar,Bengaluru Central,Bengaluru,01/03/2025,4,375,0
+85,1042,Speaker,Electronics,Priya Iyer,Vellore Central,Vellore,03/03/2025,1,1480,20
+86,1042,Linen Dress,Clothing,Priya Iyer,Vellore Central,Vellore,03/03/2025,2,885,0
+87,1043,Lunch Box,Home,Vijay Rao,Kochi Central,Kochi,04/03/2025,3,290,0
+88,1043,Planner,Stationery,Vijay Rao,Kochi Central,Kochi,04/03/2025,4,1395,20
+89,1044,Keyboard,Electronics,Asha Rao,Madurai Central,Madurai,06/03/2025,1,800,0
+90,1044,Cotton Shirt,Clothing,Asha Rao,Madurai Central,Madurai,06/03/2025,2,205,0
+91,1045,Water Bottle,Home,Arjun Kumar,Chennai Central,Chennai,07/03/2025,3,1310,20
+92,1045,Sketchbook,Stationery,Arjun Kumar,Chennai Central,Chennai,07/03/2025,4,715,0
+93,1046,Wireless Mouse,Electronics,Meera Iyer,Bengaluru Central,Bengaluru,09/03/2025,1,120,0
+94,1046,Polo Shirt,Clothing,Meera Iyer,Bengaluru Central,Bengaluru,09/03/2025,2,1225,20
+95,1047,Coffee Mug,Home,Nila Iyer,Vellore Central,Vellore,10/03/2025,3,630,0
+96,1047,Pencil Set,Stationery,Nila Iyer,Vellore Central,Vellore,10/03/2025,4,1735,0
+97,1048,USB Hub,Electronics,Kavya Rao,Kochi Central,Kochi,12/03/2025,1,1140,20
+98,1048,Denim Jeans,Clothing,Kavya Rao,Kochi Central,Kochi,12/03/2025,2,545,0
+99,1049,Frying Pan,Home,Karthik Kumar,Madurai Central,Madurai,13/03/2025,3,1650,0
+100,1049,Pen Set,Stationery,Karthik Kumar,Madurai Central,Madurai,13/03/2025,4,1055,20
+101,1050,Denim Jeans,Clothing,Ananya Iyer,Chennai Central,Chennai,15/03/2025,1,545,0
+102,1050,Frying Pan,Home,Ananya Iyer,Chennai Central,Chennai,15/03/2025,2,1650,0
+103,1051,Pen Set,Stationery,Dev Iyer,Bengaluru Central,Bengaluru,16/03/2025,3,1055,20
+104,1051,Headphones,Electronics,Dev Iyer,Bengaluru Central,Bengaluru,16/03/2025,4,460,0
+105,1052,Scarf,Clothing,Priya Rao,Vellore Central,Vellore,18/03/2025,1,1565,0
+106,1052,Desk Lamp,Home,Priya Rao,Vellore Central,Vellore,18/03/2025,2,970,20
+107,1053,Notebook,Stationery,Vijay Kumar,Kochi Central,Kochi,19/03/2025,3,375,0
+108,1053,Speaker,Electronics,Vijay Kumar,Kochi Central,Kochi,19/03/2025,4,1480,0
+109,1054,Linen Dress,Clothing,Asha Kumar,Madurai Central,Madurai,20/03/2025,1,885,20
+110,1054,Lunch Box,Home,Asha Kumar,Madurai Central,Madurai,20/03/2025,2,290,0
+111,1055,Planner,Stationery,Arjun Iyer,Chennai Central,Chennai,22/03/2025,3,1395,0
+112,1055,Keyboard,Electronics,Arjun Iyer,Chennai Central,Chennai,22/03/2025,4,800,20
+113,1056,Cotton Shirt,Clothing,Meera Rao,Bengaluru Central,Bengaluru,23/03/2025,1,205,0
+114,1056,Water Bottle,Home,Meera Rao,Bengaluru Central,Bengaluru,23/03/2025,2,1310,0
+115,1057,Sketchbook,Stationery,Nila Rao,Vellore Central,Vellore,25/03/2025,3,715,20
+116,1057,Wireless Mouse,Electronics,Nila Rao,Vellore Central,Vellore,25/03/2025,4,120,0
+117,1058,Polo Shirt,Clothing,Kavya Kumar,Kochi Central,Kochi,26/03/2025,1,1225,0
+118,1058,Coffee Mug,Home,Kavya Kumar,Kochi Central,Kochi,26/03/2025,2,630,20
+119,1059,Pencil Set,Stationery,Karthik Iyer,Madurai Central,Madurai,28/03/2025,3,1735,0
+120,1059,USB Hub,Electronics,Karthik Iyer,Madurai Central,Madurai,28/03/2025,4,1140,0
+121,1060,Coffee Mug,Home,Ananya Rao,Chennai Central,Chennai,29/03/2025,1,630,20
+122,1060,Pencil Set,Stationery,Ananya Rao,Chennai Central,Chennai,29/03/2025,2,1735,0
+123,1061,USB Hub,Electronics,Dev Rao,Bengaluru Central,Bengaluru,31/03/2025,3,1140,0
+124,1061,Denim Jeans,Clothing,Dev Rao,Bengaluru Central,Bengaluru,31/03/2025,4,545,20
+125,1062,Frying Pan,Home,Priya Kumar,Vellore Central,Vellore,01/04/2025,1,1650,0
+126,1062,Pen Set,Stationery,Priya Kumar,Vellore Central,Vellore,01/04/2025,2,1055,0
+127,1063,Headphones,Electronics,Vijay Iyer,Kochi Central,Kochi,03/04/2025,3,460,20
+128,1063,Scarf,Clothing,Vijay Iyer,Kochi Central,Kochi,03/04/2025,4,1565,0
+129,1064,Desk Lamp,Home,Asha Iyer,Madurai Central,Madurai,04/04/2025,1,970,0
+130,1064,Notebook,Stationery,Asha Iyer,Madurai Central,Madurai,04/04/2025,2,375,20
+131,1065,Speaker,Electronics,Arjun Rao,Chennai Central,Chennai,06/04/2025,3,1480,0
+132,1065,Linen Dress,Clothing,Arjun Rao,Chennai Central,Chennai,06/04/2025,4,885,0
+133,1066,Lunch Box,Home,Meera Kumar,Bengaluru Central,Bengaluru,07/04/2025,1,290,20
+134,1066,Planner,Stationery,Meera Kumar,Bengaluru Central,Bengaluru,07/04/2025,2,1395,0
+135,1067,Keyboard,Electronics,Nila Kumar,Vellore Central,Vellore,08/04/2025,3,800,0
+136,1067,Cotton Shirt,Clothing,Nila Kumar,Vellore Central,Vellore,08/04/2025,4,205,20
+137,1068,Water Bottle,Home,Kavya Iyer,Kochi Central,Kochi,10/04/2025,1,1310,0
+138,1068,Sketchbook,Stationery,Kavya Iyer,Kochi Central,Kochi,10/04/2025,2,715,0
+139,1069,Wireless Mouse,Electronics,Karthik Rao,Madurai Central,Madurai,11/04/2025,3,120,20
+140,1069,Polo Shirt,Clothing,Karthik Rao,Madurai Central,Madurai,11/04/2025,4,1225,0
+141,1070,Sketchbook,Stationery,Ananya Kumar,Chennai Central,Chennai,13/04/2025,1,715,0
+142,1070,Wireless Mouse,Electronics,Ananya Kumar,Chennai Central,Chennai,13/04/2025,2,120,20
+143,1071,Polo Shirt,Clothing,Dev Kumar,Bengaluru Central,Bengaluru,14/04/2025,3,1225,0
+144,1071,Coffee Mug,Home,Dev Kumar,Bengaluru Central,Bengaluru,14/04/2025,4,630,0
+145,1072,Pencil Set,Stationery,Priya Iyer,Vellore Central,Vellore,16/04/2025,1,1735,20
+146,1072,USB Hub,Electronics,Priya Iyer,Vellore Central,Vellore,16/04/2025,2,1140,0
+147,1073,Denim Jeans,Clothing,Vijay Rao,Kochi Central,Kochi,17/04/2025,3,545,0
+148,1073,Frying Pan,Home,Vijay Rao,Kochi Central,Kochi,17/04/2025,4,1650,20
+149,1074,Pen Set,Stationery,Asha Rao,Madurai Central,Madurai,19/04/2025,1,1055,0
+150,1074,Headphones,Electronics,Asha Rao,Madurai Central,Madurai,19/04/2025,2,460,0
+151,1075,Scarf,Clothing,Arjun Kumar,Chennai Central,Chennai,20/04/2025,3,1565,20
+152,1075,Desk Lamp,Home,Arjun Kumar,Chennai Central,Chennai,20/04/2025,4,970,0
+153,1076,Notebook,Stationery,Meera Iyer,Bengaluru Central,Bengaluru,22/04/2025,1,375,0
+154,1076,Speaker,Electronics,Meera Iyer,Bengaluru Central,Bengaluru,22/04/2025,2,1480,20
+155,1077,Linen Dress,Clothing,Nila Iyer,Vellore Central,Vellore,23/04/2025,3,885,0
+156,1077,Lunch Box,Home,Nila Iyer,Vellore Central,Vellore,23/04/2025,4,290,0
+157,1078,Planner,Stationery,Kavya Rao,Kochi Central,Kochi,25/04/2025,1,1395,20
+158,1078,Keyboard,Electronics,Kavya Rao,Kochi Central,Kochi,25/04/2025,2,800,0
+159,1079,Cotton Shirt,Clothing,Karthik Kumar,Madurai Central,Madurai,26/04/2025,3,205,0
+160,1079,Water Bottle,Home,Karthik Kumar,Madurai Central,Madurai,26/04/2025,4,1310,20
+161,1080,Keyboard,Electronics,Ananya Iyer,Chennai Central,Chennai,27/04/2025,1,800,0
+162,1080,Cotton Shirt,Clothing,Ananya Iyer,Chennai Central,Chennai,27/04/2025,2,205,0
+163,1081,Water Bottle,Home,Dev Iyer,Bengaluru Central,Bengaluru,29/04/2025,3,1310,20
+164,1081,Sketchbook,Stationery,Dev Iyer,Bengaluru Central,Bengaluru,29/04/2025,4,715,0
+165,1082,Wireless Mouse,Electronics,Priya Rao,Vellore Central,Vellore,30/04/2025,1,120,0
+166,1082,Polo Shirt,Clothing,Priya Rao,Vellore Central,Vellore,30/04/2025,2,1225,20
+167,1083,Coffee Mug,Home,Vijay Kumar,Kochi Central,Kochi,02/05/2025,3,630,0
+168,1083,Pencil Set,Stationery,Vijay Kumar,Kochi Central,Kochi,02/05/2025,4,1735,0
+169,1084,USB Hub,Electronics,Asha Kumar,Madurai Central,Madurai,03/05/2025,1,1140,20
+170,1084,Denim Jeans,Clothing,Asha Kumar,Madurai Central,Madurai,03/05/2025,2,545,0
+171,1085,Frying Pan,Home,Arjun Iyer,Chennai Central,Chennai,05/05/2025,3,1650,0
+172,1085,Pen Set,Stationery,Arjun Iyer,Chennai Central,Chennai,05/05/2025,4,1055,20
+173,1086,Headphones,Electronics,Meera Rao,Bengaluru Central,Bengaluru,06/05/2025,1,460,0
+174,1086,Scarf,Clothing,Meera Rao,Bengaluru Central,Bengaluru,06/05/2025,2,1565,0
+175,1087,Desk Lamp,Home,Nila Rao,Vellore Central,Vellore,08/05/2025,3,970,20
+176,1087,Notebook,Stationery,Nila Rao,Vellore Central,Vellore,08/05/2025,4,375,0
+177,1088,Speaker,Electronics,Kavya Kumar,Kochi Central,Kochi,09/05/2025,1,1480,0
+178,1088,Linen Dress,Clothing,Kavya Kumar,Kochi Central,Kochi,09/05/2025,2,885,20
+179,1089,Lunch Box,Home,Karthik Iyer,Madurai Central,Madurai,11/05/2025,3,290,0
+180,1089,Planner,Stationery,Karthik Iyer,Madurai Central,Madurai,11/05/2025,4,1395,0
+181,1090,Linen Dress,Clothing,Ananya Rao,Chennai Central,Chennai,12/05/2025,1,885,20
+182,1090,Lunch Box,Home,Ananya Rao,Chennai Central,Chennai,12/05/2025,2,290,0
+183,1091,Planner,Stationery,Dev Rao,Bengaluru Central,Bengaluru,14/05/2025,3,1395,0
+184,1091,Keyboard,Electronics,Dev Rao,Bengaluru Central,Bengaluru,14/05/2025,4,800,20
+185,1092,Cotton Shirt,Clothing,Priya Kumar,Vellore Central,Vellore,15/05/2025,1,205,0
+186,1092,Water Bottle,Home,Priya Kumar,Vellore Central,Vellore,15/05/2025,2,1310,0
+187,1093,Sketchbook,Stationery,Vijay Iyer,Kochi Central,Kochi,16/05/2025,3,715,20
+188,1093,Wireless Mouse,Electronics,Vijay Iyer,Kochi Central,Kochi,16/05/2025,4,120,0
+189,1094,Polo Shirt,Clothing,Asha Iyer,Madurai Central,Madurai,18/05/2025,1,1225,0
+190,1094,Coffee Mug,Home,Asha Iyer,Madurai Central,Madurai,18/05/2025,2,630,20
+191,1095,Pencil Set,Stationery,Arjun Rao,Chennai Central,Chennai,19/05/2025,3,1735,0
+192,1095,USB Hub,Electronics,Arjun Rao,Chennai Central,Chennai,19/05/2025,4,1140,0
+193,1096,Denim Jeans,Clothing,Meera Kumar,Bengaluru Central,Bengaluru,21/05/2025,1,545,20
+194,1096,Frying Pan,Home,Meera Kumar,Bengaluru Central,Bengaluru,21/05/2025,2,1650,0
+195,1097,Pen Set,Stationery,Nila Kumar,Vellore Central,Vellore,22/05/2025,3,1055,0
+196,1097,Headphones,Electronics,Nila Kumar,Vellore Central,Vellore,22/05/2025,4,460,20
+197,1098,Scarf,Clothing,Kavya Iyer,Kochi Central,Kochi,24/05/2025,1,1565,0
+198,1098,Desk Lamp,Home,Kavya Iyer,Kochi Central,Kochi,24/05/2025,2,970,0
+199,1099,Notebook,Stationery,Karthik Rao,Madurai Central,Madurai,25/05/2025,3,375,20
+200,1099,Speaker,Electronics,Karthik Rao,Madurai Central,Madurai,25/05/2025,4,1480,0
+201,1100,Desk Lamp,Home,Ananya Kumar,Chennai Central,Chennai,27/05/2025,1,970,0
+202,1100,Notebook,Stationery,Ananya Kumar,Chennai Central,Chennai,27/05/2025,2,375,20
+203,1101,Speaker,Electronics,Dev Kumar,Bengaluru Central,Bengaluru,28/05/2025,3,1480,0
+204,1101,Linen Dress,Clothing,Dev Kumar,Bengaluru Central,Bengaluru,28/05/2025,4,885,0
+205,1102,Lunch Box,Home,Priya Iyer,Vellore Central,Vellore,30/05/2025,1,290,20
+206,1102,Planner,Stationery,Priya Iyer,Vellore Central,Vellore,30/05/2025,2,1395,0
+207,1103,Keyboard,Electronics,Vijay Rao,Kochi Central,Kochi,31/05/2025,3,800,0
+208,1103,Cotton Shirt,Clothing,Vijay Rao,Kochi Central,Kochi,31/05/2025,4,205,20
+209,1104,Water Bottle,Home,Asha Rao,Madurai Central,Madurai,02/06/2025,1,1310,0
+210,1104,Sketchbook,Stationery,Asha Rao,Madurai Central,Madurai,02/06/2025,2,715,0
+211,1105,Wireless Mouse,Electronics,Arjun Kumar,Chennai Central,Chennai,03/06/2025,3,120,20
+212,1105,Polo Shirt,Clothing,Arjun Kumar,Chennai Central,Chennai,03/06/2025,4,1225,0
+213,1106,Coffee Mug,Home,Meera Iyer,Bengaluru Central,Bengaluru,04/06/2025,1,630,0
+214,1106,Pencil Set,Stationery,Meera Iyer,Bengaluru Central,Bengaluru,04/06/2025,2,1735,20
+215,1107,USB Hub,Electronics,Nila Iyer,Vellore Central,Vellore,06/06/2025,3,1140,0
+216,1107,Denim Jeans,Clothing,Nila Iyer,Vellore Central,Vellore,06/06/2025,4,545,0
+217,1108,Frying Pan,Home,Kavya Rao,Kochi Central,Kochi,07/06/2025,1,1650,20
+218,1108,Pen Set,Stationery,Kavya Rao,Kochi Central,Kochi,07/06/2025,2,1055,0
+219,1109,Headphones,Electronics,Karthik Kumar,Madurai Central,Madurai,09/06/2025,3,460,0
+220,1109,Scarf,Clothing,Karthik Kumar,Madurai Central,Madurai,09/06/2025,4,1565,20
+221,1110,Pen Set,Stationery,Ananya Iyer,Chennai Central,Chennai,10/06/2025,1,1055,0
+222,1110,Headphones,Electronics,Ananya Iyer,Chennai Central,Chennai,10/06/2025,2,460,0
+223,1111,Scarf,Clothing,Dev Iyer,Bengaluru Central,Bengaluru,12/06/2025,3,1565,20
+224,1111,Desk Lamp,Home,Dev Iyer,Bengaluru Central,Bengaluru,12/06/2025,4,970,0
+225,1112,Notebook,Stationery,Priya Rao,Vellore Central,Vellore,13/06/2025,1,375,0
+226,1112,Speaker,Electronics,Priya Rao,Vellore Central,Vellore,13/06/2025,2,1480,20
+227,1113,Linen Dress,Clothing,Vijay Kumar,Kochi Central,Kochi,15/06/2025,3,885,0
+228,1113,Lunch Box,Home,Vijay Kumar,Kochi Central,Kochi,15/06/2025,4,290,0
+229,1114,Planner,Stationery,Asha Kumar,Madurai Central,Madurai,16/06/2025,1,1395,20
+230,1114,Keyboard,Electronics,Asha Kumar,Madurai Central,Madurai,16/06/2025,2,800,0
+231,1115,Cotton Shirt,Clothing,Arjun Iyer,Chennai Central,Chennai,18/06/2025,3,205,0
+232,1115,Water Bottle,Home,Arjun Iyer,Chennai Central,Chennai,18/06/2025,4,1310,20
+233,1116,Sketchbook,Stationery,Meera Rao,Bengaluru Central,Bengaluru,19/06/2025,1,715,0
+234,1116,Wireless Mouse,Electronics,Meera Rao,Bengaluru Central,Bengaluru,19/06/2025,2,120,0
+235,1117,Polo Shirt,Clothing,Nila Rao,Vellore Central,Vellore,21/06/2025,3,1225,20
+236,1117,Coffee Mug,Home,Nila Rao,Vellore Central,Vellore,21/06/2025,4,630,0
+237,1118,Pencil Set,Stationery,Kavya Kumar,Kochi Central,Kochi,22/06/2025,1,1735,0
+238,1118,USB Hub,Electronics,Kavya Kumar,Kochi Central,Kochi,22/06/2025,2,1140,20
+239,1119,Denim Jeans,Clothing,Karthik Iyer,Madurai Central,Madurai,23/06/2025,3,545,0
+240,1119,Frying Pan,Home,Karthik Iyer,Madurai Central,Madurai,23/06/2025,4,1650,0
+241,1120,USB Hub,Electronics,Ananya Rao,Chennai Central,Chennai,25/06/2025,1,1140,20
+242,1120,Denim Jeans,Clothing,Ananya Rao,Chennai Central,Chennai,25/06/2025,2,545,0
+243,1121,Frying Pan,Home,Dev Rao,Bengaluru Central,Bengaluru,26/06/2025,3,1650,0
+244,1121,Pen Set,Stationery,Dev Rao,Bengaluru Central,Bengaluru,26/06/2025,4,1055,20
+245,1122,Headphones,Electronics,Priya Kumar,Vellore Central,Vellore,28/06/2025,1,460,0
+246,1122,Scarf,Clothing,Priya Kumar,Vellore Central,Vellore,28/06/2025,2,1565,0
+247,1123,Desk Lamp,Home,Vijay Iyer,Kochi Central,Kochi,29/06/2025,3,970,20
+248,1123,Notebook,Stationery,Vijay Iyer,Kochi Central,Kochi,29/06/2025,4,375,0
+249,1124,Speaker,Electronics,Asha Iyer,Madurai Central,Madurai,01/07/2025,1,1480,0
+250,1124,Linen Dress,Clothing,Asha Iyer,Madurai Central,Madurai,01/07/2025,2,885,20
+251,1125,Lunch Box,Home,Arjun Rao,Chennai Central,Chennai,02/07/2025,3,290,0
+252,1125,Planner,Stationery,Arjun Rao,Chennai Central,Chennai,02/07/2025,4,1395,0
+253,1126,Keyboard,Electronics,Meera Kumar,Bengaluru Central,Bengaluru,04/07/2025,1,800,20
+254,1126,Cotton Shirt,Clothing,Meera Kumar,Bengaluru Central,Bengaluru,04/07/2025,2,205,0
+255,1127,Water Bottle,Home,Nila Kumar,Vellore Central,Vellore,05/07/2025,3,1310,0
+256,1127,Sketchbook,Stationery,Nila Kumar,Vellore Central,Vellore,05/07/2025,4,715,20
+257,1128,Wireless Mouse,Electronics,Kavya Iyer,Kochi Central,Kochi,07/07/2025,1,120,0
+258,1128,Polo Shirt,Clothing,Kavya Iyer,Kochi Central,Kochi,07/07/2025,2,1225,0
+259,1129,Coffee Mug,Home,Karthik Rao,Madurai Central,Madurai,08/07/2025,3,630,20
+260,1129,Pencil Set,Stationery,Karthik Rao,Madurai Central,Madurai,08/07/2025,4,1735,0
+261,1130,Polo Shirt,Clothing,Ananya Kumar,Chennai Central,Chennai,10/07/2025,1,1225,0
+262,1130,Coffee Mug,Home,Ananya Kumar,Chennai Central,Chennai,10/07/2025,2,630,20
+263,1131,Pencil Set,Stationery,Dev Kumar,Bengaluru Central,Bengaluru,11/07/2025,3,1735,0
+264,1131,USB Hub,Electronics,Dev Kumar,Bengaluru Central,Bengaluru,11/07/2025,4,1140,0
+265,1132,Denim Jeans,Clothing,Priya Iyer,Vellore Central,Vellore,12/07/2025,1,545,20
+266,1132,Frying Pan,Home,Priya Iyer,Vellore Central,Vellore,12/07/2025,2,1650,0
+267,1133,Pen Set,Stationery,Vijay Rao,Kochi Central,Kochi,14/07/2025,3,1055,0
+268,1133,Headphones,Electronics,Vijay Rao,Kochi Central,Kochi,14/07/2025,4,460,20
+269,1134,Scarf,Clothing,Asha Rao,Madurai Central,Madurai,15/07/2025,1,1565,0
+270,1134,Desk Lamp,Home,Asha Rao,Madurai Central,Madurai,15/07/2025,2,970,0
+271,1135,Notebook,Stationery,Arjun Kumar,Chennai Central,Chennai,17/07/2025,3,375,20
+272,1135,Speaker,Electronics,Arjun Kumar,Chennai Central,Chennai,17/07/2025,4,1480,0
+273,1136,Linen Dress,Clothing,Meera Iyer,Bengaluru Central,Bengaluru,18/07/2025,1,885,0
+274,1136,Lunch Box,Home,Meera Iyer,Bengaluru Central,Bengaluru,18/07/2025,2,290,20
+275,1137,Planner,Stationery,Nila Iyer,Vellore Central,Vellore,20/07/2025,3,1395,0
+276,1137,Keyboard,Electronics,Nila Iyer,Vellore Central,Vellore,20/07/2025,4,800,0
+277,1138,Cotton Shirt,Clothing,Kavya Rao,Kochi Central,Kochi,21/07/2025,1,205,20
+278,1138,Water Bottle,Home,Kavya Rao,Kochi Central,Kochi,21/07/2025,2,1310,0
+279,1139,Sketchbook,Stationery,Karthik Kumar,Madurai Central,Madurai,23/07/2025,3,715,0
+280,1139,Wireless Mouse,Electronics,Karthik Kumar,Madurai Central,Madurai,23/07/2025,4,120,20
+281,1140,Water Bottle,Home,Ananya Iyer,Chennai Central,Chennai,24/07/2025,1,1310,0
+282,1140,Sketchbook,Stationery,Ananya Iyer,Chennai Central,Chennai,24/07/2025,2,715,0
+283,1141,Wireless Mouse,Electronics,Dev Iyer,Bengaluru Central,Bengaluru,26/07/2025,3,120,20
+284,1141,Polo Shirt,Clothing,Dev Iyer,Bengaluru Central,Bengaluru,26/07/2025,4,1225,0
+285,1142,Coffee Mug,Home,Priya Rao,Vellore Central,Vellore,27/07/2025,1,630,0
+286,1142,Pencil Set,Stationery,Priya Rao,Vellore Central,Vellore,27/07/2025,2,1735,20
+287,1143,USB Hub,Electronics,Vijay Kumar,Kochi Central,Kochi,29/07/2025,3,1140,0
+288,1143,Denim Jeans,Clothing,Vijay Kumar,Kochi Central,Kochi,29/07/2025,4,545,0
+289,1144,Frying Pan,Home,Asha Kumar,Madurai Central,Madurai,30/07/2025,1,1650,20
+290,1144,Pen Set,Stationery,Asha Kumar,Madurai Central,Madurai,30/07/2025,2,1055,0
+291,1145,Headphones,Electronics,Arjun Iyer,Chennai Central,Chennai,31/07/2025,3,460,0
+292,1145,Scarf,Clothing,Arjun Iyer,Chennai Central,Chennai,31/07/2025,4,1565,20
+293,1146,Desk Lamp,Home,Meera Rao,Bengaluru Central,Bengaluru,02/08/2025,1,970,0
+294,1146,Notebook,Stationery,Meera Rao,Bengaluru Central,Bengaluru,02/08/2025,2,375,0
+295,1147,Speaker,Electronics,Nila Rao,Vellore Central,Vellore,03/08/2025,3,1480,20
+296,1147,Linen Dress,Clothing,Nila Rao,Vellore Central,Vellore,03/08/2025,4,885,0
+297,1148,Lunch Box,Home,Kavya Kumar,Kochi Central,Kochi,05/08/2025,1,290,0
+298,1148,Planner,Stationery,Kavya Kumar,Kochi Central,Kochi,05/08/2025,2,1395,20
+299,1149,Keyboard,Electronics,Karthik Iyer,Madurai Central,Madurai,06/08/2025,3,800,0
+300,1149,Cotton Shirt,Clothing,Karthik Iyer,Madurai Central,Madurai,06/08/2025,4,205,0
+301,1150,Planner,Stationery,Ananya Rao,Chennai Central,Chennai,08/08/2025,1,1395,20
+302,1150,Keyboard,Electronics,Ananya Rao,Chennai Central,Chennai,08/08/2025,2,800,0
+303,1151,Cotton Shirt,Clothing,Dev Rao,Bengaluru Central,Bengaluru,09/08/2025,3,205,0
+304,1151,Water Bottle,Home,Dev Rao,Bengaluru Central,Bengaluru,09/08/2025,4,1310,20
+305,1152,Sketchbook,Stationery,Priya Kumar,Vellore Central,Vellore,11/08/2025,1,715,0
+306,1152,Wireless Mouse,Electronics,Priya Kumar,Vellore Central,Vellore,11/08/2025,2,120,0
+307,1153,Polo Shirt,Clothing,Vijay Iyer,Kochi Central,Kochi,12/08/2025,3,1225,20
+308,1153,Coffee Mug,Home,Vijay Iyer,Kochi Central,Kochi,12/08/2025,4,630,0
+309,1154,Pencil Set,Stationery,Asha Iyer,Madurai Central,Madurai,14/08/2025,1,1735,0
+310,1154,USB Hub,Electronics,Asha Iyer,Madurai Central,Madurai,14/08/2025,2,1140,20
+311,1155,Denim Jeans,Clothing,Arjun Rao,Chennai Central,Chennai,15/08/2025,3,545,0
+312,1155,Frying Pan,Home,Arjun Rao,Chennai Central,Chennai,15/08/2025,4,1650,0
+313,1156,Pen Set,Stationery,Meera Kumar,Bengaluru Central,Bengaluru,17/08/2025,1,1055,20
+314,1156,Headphones,Electronics,Meera Kumar,Bengaluru Central,Bengaluru,17/08/2025,2,460,0
+315,1157,Scarf,Clothing,Nila Kumar,Vellore Central,Vellore,18/08/2025,3,1565,0
+316,1157,Desk Lamp,Home,Nila Kumar,Vellore Central,Vellore,18/08/2025,4,970,20
+317,1158,Notebook,Stationery,Kavya Iyer,Kochi Central,Kochi,19/08/2025,1,375,0
+318,1158,Speaker,Electronics,Kavya Iyer,Kochi Central,Kochi,19/08/2025,2,1480,0
+319,1159,Linen Dress,Clothing,Karthik Rao,Madurai Central,Madurai,21/08/2025,3,885,20
+320,1159,Lunch Box,Home,Karthik Rao,Madurai Central,Madurai,21/08/2025,4,290,0
+321,1160,Speaker,Electronics,Ananya Kumar,Chennai Central,Chennai,22/08/2025,1,1480,0
+322,1160,Linen Dress,Clothing,Ananya Kumar,Chennai Central,Chennai,22/08/2025,2,885,20
+323,1161,Lunch Box,Home,Dev Kumar,Bengaluru Central,Bengaluru,24/08/2025,3,290,0
+324,1161,Planner,Stationery,Dev Kumar,Bengaluru Central,Bengaluru,24/08/2025,4,1395,0
+325,1162,Keyboard,Electronics,Priya Iyer,Vellore Central,Vellore,25/08/2025,1,800,20
+326,1162,Cotton Shirt,Clothing,Priya Iyer,Vellore Central,Vellore,25/08/2025,2,205,0
+327,1163,Water Bottle,Home,Vijay Rao,Kochi Central,Kochi,27/08/2025,3,1310,0
+328,1163,Sketchbook,Stationery,Vijay Rao,Kochi Central,Kochi,27/08/2025,4,715,20
+329,1164,Wireless Mouse,Electronics,Asha Rao,Madurai Central,Madurai,28/08/2025,1,120,0
+330,1164,Polo Shirt,Clothing,Asha Rao,Madurai Central,Madurai,28/08/2025,2,1225,0
+331,1165,Coffee Mug,Home,Arjun Kumar,Chennai Central,Chennai,30/08/2025,3,630,20
+332,1165,Pencil Set,Stationery,Arjun Kumar,Chennai Central,Chennai,30/08/2025,4,1735,0
+333,1166,USB Hub,Electronics,Meera Iyer,Bengaluru Central,Bengaluru,31/08/2025,1,1140,0
+334,1166,Denim Jeans,Clothing,Meera Iyer,Bengaluru Central,Bengaluru,31/08/2025,2,545,20
+335,1167,Frying Pan,Home,Nila Iyer,Vellore Central,Vellore,02/09/2025,3,1650,0
+336,1167,Pen Set,Stationery,Nila Iyer,Vellore Central,Vellore,02/09/2025,4,1055,0
+337,1168,Headphones,Electronics,Kavya Rao,Kochi Central,Kochi,03/09/2025,1,460,20
+338,1168,Scarf,Clothing,Kavya Rao,Kochi Central,Kochi,03/09/2025,2,1565,0
+339,1169,Desk Lamp,Home,Karthik Kumar,Madurai Central,Madurai,05/09/2025,3,970,0
+340,1169,Notebook,Stationery,Karthik Kumar,Madurai Central,Madurai,05/09/2025,4,375,20
+341,1170,Scarf,Clothing,Ananya Iyer,Chennai Central,Chennai,06/09/2025,1,1565,0
+342,1170,Desk Lamp,Home,Ananya Iyer,Chennai Central,Chennai,06/09/2025,2,970,0
+343,1171,Notebook,Stationery,Dev Iyer,Bengaluru Central,Bengaluru,07/09/2025,3,375,20
+344,1171,Speaker,Electronics,Dev Iyer,Bengaluru Central,Bengaluru,07/09/2025,4,1480,0
+345,1172,Linen Dress,Clothing,Priya Rao,Vellore Central,Vellore,09/09/2025,1,885,0
+346,1172,Lunch Box,Home,Priya Rao,Vellore Central,Vellore,09/09/2025,2,290,20
+347,1173,Planner,Stationery,Vijay Kumar,Kochi Central,Kochi,10/09/2025,3,1395,0
+348,1173,Keyboard,Electronics,Vijay Kumar,Kochi Central,Kochi,10/09/2025,4,800,0
+349,1174,Cotton Shirt,Clothing,Asha Kumar,Madurai Central,Madurai,12/09/2025,1,205,20
+350,1174,Water Bottle,Home,Asha Kumar,Madurai Central,Madurai,12/09/2025,2,1310,0
+351,1175,Sketchbook,Stationery,Arjun Iyer,Chennai Central,Chennai,13/09/2025,3,715,0
+352,1175,Wireless Mouse,Electronics,Arjun Iyer,Chennai Central,Chennai,13/09/2025,4,120,20
+353,1176,Polo Shirt,Clothing,Meera Rao,Bengaluru Central,Bengaluru,15/09/2025,1,1225,0
+354,1176,Coffee Mug,Home,Meera Rao,Bengaluru Central,Bengaluru,15/09/2025,2,630,0
+355,1177,Pencil Set,Stationery,Nila Rao,Vellore Central,Vellore,16/09/2025,3,1735,20
+356,1177,USB Hub,Electronics,Nila Rao,Vellore Central,Vellore,16/09/2025,4,1140,0
+357,1178,Denim Jeans,Clothing,Kavya Kumar,Kochi Central,Kochi,18/09/2025,1,545,0
+358,1178,Frying Pan,Home,Kavya Kumar,Kochi Central,Kochi,18/09/2025,2,1650,20
+359,1179,Pen Set,Stationery,Karthik Iyer,Madurai Central,Madurai,19/09/2025,3,1055,0
+360,1179,Headphones,Electronics,Karthik Iyer,Madurai Central,Madurai,19/09/2025,4,460,0
+361,1180,Frying Pan,Home,Ananya Rao,Chennai Central,Chennai,21/09/2025,1,1650,20
+362,1180,Pen Set,Stationery,Ananya Rao,Chennai Central,Chennai,21/09/2025,2,1055,0
+363,1181,Headphones,Electronics,Dev Rao,Bengaluru Central,Bengaluru,22/09/2025,3,460,0
+364,1181,Scarf,Clothing,Dev Rao,Bengaluru Central,Bengaluru,22/09/2025,4,1565,20
+365,1182,Desk Lamp,Home,Priya Kumar,Vellore Central,Vellore,24/09/2025,1,970,0
+366,1182,Notebook,Stationery,Priya Kumar,Vellore Central,Vellore,24/09/2025,2,375,0
+367,1183,Speaker,Electronics,Vijay Iyer,Kochi Central,Kochi,25/09/2025,3,1480,20
+368,1183,Linen Dress,Clothing,Vijay Iyer,Kochi Central,Kochi,25/09/2025,4,885,0
+369,1184,Lunch Box,Home,Asha Iyer,Madurai Central,Madurai,26/09/2025,1,290,0
+370,1184,Planner,Stationery,Asha Iyer,Madurai Central,Madurai,26/09/2025,2,1395,20
+371,1185,Keyboard,Electronics,Arjun Rao,Chennai Central,Chennai,28/09/2025,3,800,0
+372,1185,Cotton Shirt,Clothing,Arjun Rao,Chennai Central,Chennai,28/09/2025,4,205,0
+373,1186,Water Bottle,Home,Meera Kumar,Bengaluru Central,Bengaluru,29/09/2025,1,1310,20
+374,1186,Sketchbook,Stationery,Meera Kumar,Bengaluru Central,Bengaluru,29/09/2025,2,715,0
+375,1187,Wireless Mouse,Electronics,Nila Kumar,Vellore Central,Vellore,01/10/2025,3,120,0
+376,1187,Polo Shirt,Clothing,Nila Kumar,Vellore Central,Vellore,01/10/2025,4,1225,20
+377,1188,Coffee Mug,Home,Kavya Iyer,Kochi Central,Kochi,02/10/2025,1,630,0
+378,1188,Pencil Set,Stationery,Kavya Iyer,Kochi Central,Kochi,02/10/2025,2,1735,0
+379,1189,USB Hub,Electronics,Karthik Rao,Madurai Central,Madurai,04/10/2025,3,1140,20
+380,1189,Denim Jeans,Clothing,Karthik Rao,Madurai Central,Madurai,04/10/2025,4,545,0
+381,1190,Pencil Set,Stationery,Ananya Kumar,Chennai Central,Chennai,05/10/2025,1,1735,0
+382,1190,USB Hub,Electronics,Ananya Kumar,Chennai Central,Chennai,05/10/2025,2,1140,20
+383,1191,Denim Jeans,Clothing,Dev Kumar,Bengaluru Central,Bengaluru,07/10/2025,3,545,0
+384,1191,Frying Pan,Home,Dev Kumar,Bengaluru Central,Bengaluru,07/10/2025,4,1650,0
+385,1192,Pen Set,Stationery,Priya Iyer,Vellore Central,Vellore,08/10/2025,1,1055,20
+386,1192,Headphones,Electronics,Priya Iyer,Vellore Central,Vellore,08/10/2025,2,460,0
+387,1193,Scarf,Clothing,Vijay Rao,Kochi Central,Kochi,10/10/2025,3,1565,0
+388,1193,Desk Lamp,Home,Vijay Rao,Kochi Central,Kochi,10/10/2025,4,970,20
+389,1194,Notebook,Stationery,Asha Rao,Madurai Central,Madurai,11/10/2025,1,375,0
+390,1194,Speaker,Electronics,Asha Rao,Madurai Central,Madurai,11/10/2025,2,1480,0
+391,1195,Linen Dress,Clothing,Arjun Kumar,Chennai Central,Chennai,13/10/2025,3,885,20
+392,1195,Lunch Box,Home,Arjun Kumar,Chennai Central,Chennai,13/10/2025,4,290,0
+393,1196,Planner,Stationery,Meera Iyer,Bengaluru Central,Bengaluru,14/10/2025,1,1395,0
+394,1196,Keyboard,Electronics,Meera Iyer,Bengaluru Central,Bengaluru,14/10/2025,2,800,20
+395,1197,Cotton Shirt,Clothing,Nila Iyer,Vellore Central,Vellore,15/10/2025,3,205,0
+396,1197,Water Bottle,Home,Nila Iyer,Vellore Central,Vellore,15/10/2025,4,1310,0
+397,1198,Sketchbook,Stationery,Kavya Rao,Kochi Central,Kochi,17/10/2025,1,715,20
+398,1198,Wireless Mouse,Electronics,Kavya Rao,Kochi Central,Kochi,17/10/2025,2,120,0
+399,1199,Polo Shirt,Clothing,Karthik Kumar,Madurai Central,Madurai,18/10/2025,3,1225,0
+400,1199,Coffee Mug,Home,Karthik Kumar,Madurai Central,Madurai,18/10/2025,4,630,20
+401,1200,Wireless Mouse,Electronics,Ananya Iyer,Chennai Central,Chennai,20/10/2025,1,120,0
+402,1200,Polo Shirt,Clothing,Ananya Iyer,Chennai Central,Chennai,20/10/2025,2,1225,0
+403,1201,Coffee Mug,Home,Dev Iyer,Bengaluru Central,Bengaluru,21/10/2025,3,630,20
+404,1201,Pencil Set,Stationery,Dev Iyer,Bengaluru Central,Bengaluru,21/10/2025,4,1735,0
+405,1202,USB Hub,Electronics,Priya Rao,Vellore Central,Vellore,23/10/2025,1,1140,0
+406,1202,Denim Jeans,Clothing,Priya Rao,Vellore Central,Vellore,23/10/2025,2,545,20
+407,1203,Frying Pan,Home,Vijay Kumar,Kochi Central,Kochi,24/10/2025,3,1650,0
+408,1203,Pen Set,Stationery,Vijay Kumar,Kochi Central,Kochi,24/10/2025,4,1055,0
+409,1204,Headphones,Electronics,Asha Kumar,Madurai Central,Madurai,26/10/2025,1,460,20
+410,1204,Scarf,Clothing,Asha Kumar,Madurai Central,Madurai,26/10/2025,2,1565,0
+411,1205,Desk Lamp,Home,Arjun Iyer,Chennai Central,Chennai,27/10/2025,3,970,0
+412,1205,Notebook,Stationery,Arjun Iyer,Chennai Central,Chennai,27/10/2025,4,375,20
+413,1206,Speaker,Electronics,Meera Rao,Bengaluru Central,Bengaluru,29/10/2025,1,1480,0
+414,1206,Linen Dress,Clothing,Meera Rao,Bengaluru Central,Bengaluru,29/10/2025,2,885,0
+415,1207,Lunch Box,Home,Nila Rao,Vellore Central,Vellore,30/10/2025,3,290,20
+416,1207,Planner,Stationery,Nila Rao,Vellore Central,Vellore,30/10/2025,4,1395,0
+417,1208,Keyboard,Electronics,Kavya Kumar,Kochi Central,Kochi,01/11/2025,1,800,0
+418,1208,Cotton Shirt,Clothing,Kavya Kumar,Kochi Central,Kochi,01/11/2025,2,205,20
+419,1209,Water Bottle,Home,Karthik Iyer,Madurai Central,Madurai,02/11/2025,3,1310,0
+420,1209,Sketchbook,Stationery,Karthik Iyer,Madurai Central,Madurai,02/11/2025,4,715,0
+421,1210,Cotton Shirt,Clothing,Ananya Rao,Chennai Central,Chennai,03/11/2025,1,205,20
+422,1210,Water Bottle,Home,Ananya Rao,Chennai Central,Chennai,03/11/2025,2,1310,0
+423,1211,Sketchbook,Stationery,Dev Rao,Bengaluru Central,Bengaluru,05/11/2025,3,715,0
+424,1211,Wireless Mouse,Electronics,Dev Rao,Bengaluru Central,Bengaluru,05/11/2025,4,120,20
+425,1212,Polo Shirt,Clothing,Priya Kumar,Vellore Central,Vellore,06/11/2025,1,1225,0
+426,1212,Coffee Mug,Home,Priya Kumar,Vellore Central,Vellore,06/11/2025,2,630,0
+427,1213,Pencil Set,Stationery,Vijay Iyer,Kochi Central,Kochi,08/11/2025,3,1735,20
+428,1213,USB Hub,Electronics,Vijay Iyer,Kochi Central,Kochi,08/11/2025,4,1140,0
+429,1214,Denim Jeans,Clothing,Asha Iyer,Madurai Central,Madurai,09/11/2025,1,545,0
+430,1214,Frying Pan,Home,Asha Iyer,Madurai Central,Madurai,09/11/2025,2,1650,20
+431,1215,Pen Set,Stationery,Arjun Rao,Chennai Central,Chennai,11/11/2025,3,1055,0
+432,1215,Headphones,Electronics,Arjun Rao,Chennai Central,Chennai,11/11/2025,4,460,0
+433,1216,Scarf,Clothing,Meera Kumar,Bengaluru Central,Bengaluru,12/11/2025,1,1565,20
+434,1216,Desk Lamp,Home,Meera Kumar,Bengaluru Central,Bengaluru,12/11/2025,2,970,0
+435,1217,Notebook,Stationery,Nila Kumar,Vellore Central,Vellore,14/11/2025,3,375,0
+436,1217,Speaker,Electronics,Nila Kumar,Vellore Central,Vellore,14/11/2025,4,1480,20
+437,1218,Linen Dress,Clothing,Kavya Iyer,Kochi Central,Kochi,15/11/2025,1,885,0
+438,1218,Lunch Box,Home,Kavya Iyer,Kochi Central,Kochi,15/11/2025,2,290,0
+439,1219,Planner,Stationery,Karthik Rao,Madurai Central,Madurai,17/11/2025,3,1395,20
+440,1219,Keyboard,Electronics,Karthik Rao,Madurai Central,Madurai,17/11/2025,4,800,0
+441,1220,Lunch Box,Home,Ananya Kumar,Chennai Central,Chennai,18/11/2025,1,290,0
+442,1220,Planner,Stationery,Ananya Kumar,Chennai Central,Chennai,18/11/2025,2,1395,20
+443,1221,Keyboard,Electronics,Dev Kumar,Bengaluru Central,Bengaluru,20/11/2025,3,800,0
+444,1221,Cotton Shirt,Clothing,Dev Kumar,Bengaluru Central,Bengaluru,20/11/2025,4,205,0
+445,1222,Water Bottle,Home,Priya Iyer,Vellore Central,Vellore,21/11/2025,1,1310,20
+446,1222,Sketchbook,Stationery,Priya Iyer,Vellore Central,Vellore,21/11/2025,2,715,0
+447,1223,Wireless Mouse,Electronics,Vijay Rao,Kochi Central,Kochi,22/11/2025,3,120,0
+448,1223,Polo Shirt,Clothing,Vijay Rao,Kochi Central,Kochi,22/11/2025,4,1225,20
+449,1224,Coffee Mug,Home,Asha Rao,Madurai Central,Madurai,24/11/2025,1,630,0
+450,1224,Pencil Set,Stationery,Asha Rao,Madurai Central,Madurai,24/11/2025,2,1735,0
+451,1225,USB Hub,Electronics,Arjun Kumar,Chennai Central,Chennai,25/11/2025,3,1140,20
+452,1225,Denim Jeans,Clothing,Arjun Kumar,Chennai Central,Chennai,25/11/2025,4,545,0
+453,1226,Frying Pan,Home,Meera Iyer,Bengaluru Central,Bengaluru,27/11/2025,1,1650,0
+454,1226,Pen Set,Stationery,Meera Iyer,Bengaluru Central,Bengaluru,27/11/2025,2,1055,20
+455,1227,Headphones,Electronics,Nila Iyer,Vellore Central,Vellore,28/11/2025,3,460,0
+456,1227,Scarf,Clothing,Nila Iyer,Vellore Central,Vellore,28/11/2025,4,1565,0
+457,1228,Desk Lamp,Home,Kavya Rao,Kochi Central,Kochi,30/11/2025,1,970,20
+458,1228,Notebook,Stationery,Kavya Rao,Kochi Central,Kochi,30/11/2025,2,375,0
+459,1229,Speaker,Electronics,Karthik Kumar,Madurai Central,Madurai,01/12/2025,3,1480,0
+460,1229,Linen Dress,Clothing,Karthik Kumar,Madurai Central,Madurai,01/12/2025,4,885,20
+461,1230,Notebook,Stationery,Ananya Iyer,Chennai Central,Chennai,03/12/2025,1,375,0
+462,1230,Speaker,Electronics,Ananya Iyer,Chennai Central,Chennai,03/12/2025,2,1480,0
+463,1231,Linen Dress,Clothing,Dev Iyer,Bengaluru Central,Bengaluru,04/12/2025,3,885,20
+464,1231,Lunch Box,Home,Dev Iyer,Bengaluru Central,Bengaluru,04/12/2025,4,290,0
+465,1232,Planner,Stationery,Priya Rao,Vellore Central,Vellore,06/12/2025,1,1395,0
+466,1232,Keyboard,Electronics,Priya Rao,Vellore Central,Vellore,06/12/2025,2,800,20
+467,1233,Cotton Shirt,Clothing,Vijay Kumar,Kochi Central,Kochi,07/12/2025,3,205,0
+468,1233,Water Bottle,Home,Vijay Kumar,Kochi Central,Kochi,07/12/2025,4,1310,0
+469,1234,Sketchbook,Stationery,Asha Kumar,Madurai Central,Madurai,09/12/2025,1,715,20
+470,1234,Wireless Mouse,Electronics,Asha Kumar,Madurai Central,Madurai,09/12/2025,2,120,0
+471,1235,Polo Shirt,Clothing,Arjun Iyer,Chennai Central,Chennai,10/12/2025,3,1225,0
+472,1235,Coffee Mug,Home,Arjun Iyer,Chennai Central,Chennai,10/12/2025,4,630,20
+473,1236,Pencil Set,Stationery,Meera Rao,Bengaluru Central,Bengaluru,11/12/2025,1,1735,0
+474,1236,USB Hub,Electronics,Meera Rao,Bengaluru Central,Bengaluru,11/12/2025,2,1140,0
+475,1237,Denim Jeans,Clothing,Nila Rao,Vellore Central,Vellore,13/12/2025,3,545,20
+476,1237,Frying Pan,Home,Nila Rao,Vellore Central,Vellore,13/12/2025,4,1650,0
+477,1238,Pen Set,Stationery,Kavya Kumar,Kochi Central,Kochi,14/12/2025,1,1055,0
+478,1238,Headphones,Electronics,Kavya Kumar,Kochi Central,Kochi,14/12/2025,2,460,20
+479,1239,Scarf,Clothing,Karthik Iyer,Madurai Central,Madurai,16/12/2025,3,1565,0
+480,1239,Desk Lamp,Home,Karthik Iyer,Madurai Central,Madurai,16/12/2025,4,970,0
+481,1240,Headphones,Electronics,Ananya Rao,Chennai Central,Chennai,17/12/2025,1,460,20
+482,1240,Scarf,Clothing,Ananya Rao,Chennai Central,Chennai,17/12/2025,2,1565,0
+483,1241,Desk Lamp,Home,Dev Rao,Bengaluru Central,Bengaluru,19/12/2025,3,970,0
+484,1241,Notebook,Stationery,Dev Rao,Bengaluru Central,Bengaluru,19/12/2025,4,375,20
+485,1242,Speaker,Electronics,Priya Kumar,Vellore Central,Vellore,20/12/2025,1,1480,0
+486,1242,Linen Dress,Clothing,Priya Kumar,Vellore Central,Vellore,20/12/2025,2,885,0
+487,1243,Lunch Box,Home,Vijay Iyer,Kochi Central,Kochi,22/12/2025,3,290,20
+488,1243,Planner,Stationery,Vijay Iyer,Kochi Central,Kochi,22/12/2025,4,1395,0
+489,1244,Keyboard,Electronics,Asha Iyer,Madurai Central,Madurai,23/12/2025,1,800,0
+490,1244,Cotton Shirt,Clothing,Asha Iyer,Madurai Central,Madurai,23/12/2025,2,205,20
+491,1245,Water Bottle,Home,Arjun Rao,Chennai Central,Chennai,25/12/2025,3,1310,0
+492,1245,Sketchbook,Stationery,Arjun Rao,Chennai Central,Chennai,25/12/2025,4,715,0
+493,1246,Wireless Mouse,Electronics,Meera Kumar,Bengaluru Central,Bengaluru,26/12/2025,1,120,20
+494,1246,Polo Shirt,Clothing,Meera Kumar,Bengaluru Central,Bengaluru,26/12/2025,2,1225,0
+495,1247,Coffee Mug,Home,Nila Kumar,Vellore Central,Vellore,28/12/2025,3,630,0
+496,1247,Pencil Set,Stationery,Nila Kumar,Vellore Central,Vellore,28/12/2025,4,1735,20
+497,1248,USB Hub,Electronics,Kavya Iyer,Kochi Central,Kochi,29/12/2025,1,1140,0
+498,1248,Denim Jeans,Clothing,Kavya Iyer,Kochi Central,Kochi,29/12/2025,2,545,0
+499,1249,Frying Pan,Home,Karthik Rao,Madurai Central,Madurai,31/12/2025,3,1650,20
+500,1249,Pen Set,Stationery,Karthik Rao,Madurai Central,Madurai,31/12/2025,4,1055,0
+1,1000,Wireless Mouse,Electronics,Ananya Rao,Chennai Central,Chennai,01/01/2025,1,120,20
+501,1000,Polo Shirt,Clothing,Ananya Rao,Chennai Central,Chennai,01/01/2025,-1,1225,0
